@@ -1,6 +1,6 @@
 # Jefferson Felix
 
-> Consultoria técnica e construção de produto digital para fundadores e times de produto. Duas frentes: destravar decisões de arquitetura caras demais para errar, e construir o produto do zero até produção.
+> Consultoria técnica, construção de produto digital e integração de WhatsApp e agentes de IA, para fundadores, times de produto e empresas com sistema próprio. Três frentes: destravar decisões de arquitetura caras demais para errar, construir o produto do zero até produção, e ligar sistemas existentes ao WhatsApp e a agentes de IA.
 
 Site de uma página só, em português (pt-BR), em https://jeffersonfelix.dev/. Contato direto: contato@jeffersonfelix.dev. O ponto de entrada comercial é uma conversa de diagnóstico de 30 minutos, remota, agendada em https://calendly.com/contato-jeffersonfelix/30min.
 
@@ -8,6 +8,7 @@ Site de uma página só, em português (pt-BR), em https://jeffersonfelix.dev/. 
 
 - [Consultoria técnica e arquitetura](https://jeffersonfelix.dev/#servicos): para quando o sistema já existe e a próxima decisão é cara — reescrever ou refatorar, escalar ou simplificar, contratar ou reorganizar. Entrega revisão de arquitetura, stack e infraestrutura; mapa de riscos técnicos e dívida ordenado por custo de adiar; plano de evolução priorizado com trade-offs explícitos; e acompanhamento do time durante a execução.
 - [Produto digital do zero](https://jeffersonfelix.dev/#servicos): para quando a ideia já está validada e falta quem construa. Recorte do MVP, arquitetura e ambientes desde o primeiro dia, desenvolvimento ponta a ponta em ciclos curtos, deploy, monitoramento e handoff documentado.
+- [WhatsApp e agentes de IA](https://jeffersonfelix.dev/#servicos): para quando o sistema já roda e precisa atender o cliente pelo WhatsApp. WhatsApp ligado a PDV, ERP ou CRM; agente de IA sob medida, com os dados e as regras do negócio; diagnóstico de erros e bloqueios da API oficial da Meta; e manutenção do sistema existente, por escopo fechado ou mensalidade.
 
 ## Trabalhos
 
